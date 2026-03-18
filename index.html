@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Manga Pro App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 Manga Pro App</h1>
+
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Manga qidir...">
+  <button onclick="searchManga()">Qidir</button>
+</div>
+
+<div id="results" class="grid"></div>
+
+<h2>❤️ Sevimlilar</h2>
+<div id="favorites" class="grid"></div>
+
+<div class="pagination">
+  <button onclick="prevPage()">⬅️</button>
+  <span id="pageNum">1</span>
+  <button onclick="nextPage()">➡️</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
